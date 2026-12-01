@@ -1,0 +1,6 @@
+{
+  "name": "Quad Vector — ISU E-Scooter Asteroids",
+  "description": "An Asteroids-style arcade game where an Iowa State University student dodges and clears electric scooters across Central Campus while uncovering hidden real campus policies and e-scooter safety facts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
