@@ -28,12 +28,12 @@ export function TitleOverlay({
       <div className="my-auto flex flex-col items-center text-center max-w-2xl mx-auto">
         <div className="mb-4">
           <svg
-            width="360"
+            width="420"
             height="92"
-            viewBox="0 0 360 92"
+            viewBox="0 0 420 92"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="w-[290px] sm:w-[360px] h-auto"
+            className="w-[310px] sm:w-[420px] h-auto"
             aria-label="Quad Vector"
           >
             {/* Vector student + scooter emblem */}
@@ -61,8 +61,8 @@ export function TitleOverlay({
               fill="#F1BE48"
               fontFamily="JetBrains Mono, monospace"
               fontWeight="500"
-              fontSize="12"
-              letterSpacing="1.6"
+              fontSize="11.5"
+              letterSpacing="1.2"
             >
               ISU CENTRAL CAMPUS SCOOTER DODGE
             </text>
