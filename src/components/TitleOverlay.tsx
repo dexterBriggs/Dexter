@@ -28,13 +28,13 @@ export function TitleOverlay({
       <div className="my-auto flex flex-col items-center text-center max-w-2xl mx-auto">
         <div className="mb-4">
           <svg
-            width="420"
+            width="480"
             height="92"
-            viewBox="0 0 420 92"
+            viewBox="0 0 480 92"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="w-[310px] sm:w-[420px] h-auto"
-            aria-label="Quad Vector"
+            className="w-[320px] sm:w-[460px] h-auto"
+            aria-label="ISU Scooter Dash"
           >
             {/* Vector student + scooter emblem */}
             <g transform="translate(18, 16)">
@@ -50,10 +50,10 @@ export function TitleOverlay({
               fill="#F4F1EA"
               fontFamily="Barlow Condensed, sans-serif"
               fontWeight="800"
-              fontSize="48"
-              letterSpacing="2"
+              fontSize="46"
+              letterSpacing="1.6"
             >
-              QUAD VECTOR
+              ISU SCOOTER DASH
             </text>
             <text
               x="88"

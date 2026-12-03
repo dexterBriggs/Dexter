@@ -1,4 +1,4 @@
-name: Deploy Quad Vector to GitHub Pages
+name: Deploy ISU Scooter Dash to GitHub Pages
 
 on:
   push:
